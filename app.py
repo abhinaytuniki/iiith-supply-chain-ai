@@ -37,16 +37,15 @@ if page == "Overview":
         "AI-Powered Supply Chain & Manufacturing"
     )
 
-    st.caption("Proposed Executive Education Programme")
+    st.caption("Executive Education Programme")
 
     st.info("Status: Market Validation Required")
 
-    col1, col2, col3, col4 = st.columns(4)
+    col1, col2, col3 = st.columns(3)
 
     col1.metric("Duration", "4 Months")
     col2.metric("Indicative Fee", "₹1.25 Lakh")
     col3.metric("Pilot Cohort", "40")
-    col4.metric("Gross Revenue Potential", "₹50 Lakh")
 
     st.divider()
 
@@ -60,7 +59,7 @@ if page == "Overview":
     manufacturing efficiency.
     """)
 
-    st.subheader("Proposed Value Proposition")
+    st.subheader("Value Proposition")
 
     st.markdown("""
     - AI-powered demand forecasting
