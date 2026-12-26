@@ -17,7 +17,7 @@ def metrics(items):
     for col,(label,value) in zip(cols,items): col.metric(label,value)
 
 competitors=pd.DataFrame([
-    {'Institute':'IIT Madras + CII','Programme':'Supply Chain Management: Data + AI','Fee (₹)':65000,'Duration':'Verify with provider','Positioning':'Recorded content, no coding'},
+    {'Institute':'IIT Madras + CII','Programme':'Supply Chain Management: Data + AI','Fee (₹)':65000,'Duration':'6 months','Positioning':'Recorded content, no coding'},
     {'Institute':'IIT Delhi','Programme':'AI for Supply Chain & Operations','Fee (₹)':120000,'Duration':'6 months','Positioning':'Live online, analytics and AI capstone'},
     {'Institute':'IIIT Hyderabad (Proposed)','Programme':'AI-Powered Supply Chain & Manufacturing','Fee (₹)':125000,'Duration':'4 months','Positioning':'Manufacturing AI and operational decision-making'}])
 
@@ -53,7 +53,7 @@ elif page=='Target Audience':
     st.write('Primary: individual professionals seeking career progression. Secondary: enterprise L&D teams sponsoring operations managers. Validate both through interviews.')
 
 elif page=='Competitor Analysis':
-    heading('Competitor Benchmarking ', ' Officially published fees versus proposed pricing')
+    heading('Competitor Benchmarking', ' Officially published fees versus proposed pricing')
     st.dataframe(competitors,hide_index=True,use_container_width=True)
     fig=px.bar(competitors,x='Institute',y='Fee (₹)',color='Institute',text_auto=',',title='Programme fee comparison (₹, before GST where applicable)')
     fig.update_layout(showlegend=False)
