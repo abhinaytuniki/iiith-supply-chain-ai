@@ -39,7 +39,6 @@ elif page=='Market Opportunity':
     st.dataframe(data,hide_index=True,use_container_width=True)
     st.subheader('Why now?')
     st.write('AI is transforming supply chains from reactive, cost-driven operations into intelligent, predictive and resilient business ecosystems, creating an urgent need for professionals who can lead this transition')
-    st.link_button('IIT Delhi programme benchmark','https://cepqip.iitd.ac.in/post/program/executive-management-programme-in-ai-for-supply-chain-and-operations-batch-4')
     st.link_button('IIT Madras + CII programme benchmark','https://code.iitm.ac.in/scm-data-ai')
     st.subheader('Validation before launch')
     st.write('Interview 15–20 operations leaders, survey at least 100 relevant professionals, and test willingness to pay. These are proposed research targets, not completed research.')
@@ -54,7 +53,7 @@ elif page=='Target Audience':
     st.write('Primary: individual professionals seeking career progression. Secondary: enterprise L&D teams sponsoring operations managers. Validate both through interviews.')
 
 elif page=='Competitor Analysis':
-    heading('Competitor Benchmarking','Officially published fees versus proposed pricing')
+    heading('Competitor Benchmarking ', ' Officially published fees versus proposed pricing')
     st.dataframe(competitors,hide_index=True,use_container_width=True)
     fig=px.bar(competitors,x='Institute',y='Fee (₹)',color='Institute',text_auto=',',title='Programme fee comparison (₹, before GST where applicable)')
     fig.update_layout(showlegend=False)
