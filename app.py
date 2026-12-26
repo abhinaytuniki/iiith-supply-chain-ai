@@ -38,7 +38,7 @@ elif page=='Market Opportunity':
     data=pd.DataFrame([['Demand volatility','Forecasting','Compare baseline and ML forecasts'],['Inventory imbalance','Inventory optimisation','Evaluate service level and stock trade-offs'],['Unplanned downtime','Predictive maintenance','Identify potential equipment failures'],['Quality defects','Computer vision','Evaluate automated inspection'],['Procurement risk','Supplier analytics','Score suppliers using operational KPIs']],columns=['Business challenge','AI opportunity','Proposed practical application'])
     st.dataframe(data,hide_index=True,use_container_width=True)
     st.subheader('Why now?')
-    st.write('Established Indian institutions are already offering AI-integrated supply chain programmes. This is evidence of competitive activity, not proof of demand for the proposed IIITH offering.')
+    st.write('AI is transforming supply chains from reactive, cost-driven operations into intelligent, predictive and resilient business ecosystems, creating an urgent need for professionals who can lead this transition')
     st.link_button('IIT Delhi programme benchmark','https://cepqip.iitd.ac.in/post/program/executive-management-programme-in-ai-for-supply-chain-and-operations-batch-4')
     st.link_button('IIT Madras + CII programme benchmark','https://code.iitm.ac.in/scm-data-ai')
     st.subheader('Validation before launch')
