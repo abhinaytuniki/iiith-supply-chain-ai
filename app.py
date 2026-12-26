@@ -64,7 +64,7 @@ elif page=='Competitor Analysis':
 
 elif page=='Proposed Programme':
     heading('Proposed Programme','A decision-oriented executive learning experience')
-    metrics([('Duration','4 months'),('Indicative fee','₹1.25 lakh'),('Format','Weekend / blended'),('Pilot','40 learners')])
+    metrics([('Duration','4 months'),('Indicative fee','₹1.25 lakh'),('Format','Weekend/blended'),('Pilot','40 learners')])
     st.subheader('Value proposition')
     st.write('Enable operations and supply chain professionals to translate AI opportunities into measurable business outcomes, evaluate solutions and lead implementation.')
     st.subheader('Proposed delivery model')
